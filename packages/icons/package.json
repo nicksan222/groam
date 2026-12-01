@@ -2,11 +2,11 @@
   "name": "@groam/icons",
   "version": "0.0.0",
   "dependencies": {
-    "lucide-react": "^1.48.0"
+    "lucide-react": "^1.83.0"
   },
   "devDependencies": {
     "@groam/typescript-config": "workspace:*",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "~7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
