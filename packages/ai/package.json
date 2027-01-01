@@ -2,21 +2,21 @@
   "name": "@groam/ai",
   "version": "0.0.0",
   "dependencies": {
-    "@convex-dev/agent": "^0.7.3",
+    "@convex-dev/agent": "^0.7.14",
     "@groam/icons": "workspace:*",
     "@groam/ui": "workspace:*",
-    "@json-render/core": "0.21.0",
-    "@json-render/react": "0.21.0",
-    "@json-render/shadcn": "0.21.0",
-    "convex": "^1.46.0",
+    "@json-render/core": "0.24.0",
+    "@json-render/react": "0.24.0",
+    "@json-render/shadcn": "0.24.0",
+    "convex": "^1.52.0",
     "zod": "^4.6.6"
   },
   "devDependencies": {
     "@groam/typescript-config": "workspace:*",
     "@groam/vitest-config": "workspace:*",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
     "vitest": "catalog:"

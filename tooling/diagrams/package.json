@@ -3,13 +3,13 @@
   "description": "Render the Excalidraw sources under docs/ to committed SVG files.",
   "version": "0.0.0",
   "dependencies": {
-    "@excalidraw/utils": "0.1.5",
-    "playwright": "^1.63.0"
+    "@excalidraw/utils": "0.1.10",
+    "playwright": "^1.66.1"
   },
   "devDependencies": {
     "@groam/typescript-config": "workspace:*",
-    "@types/node": "^26.6.3",
-    "typescript": "~7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "~7.1.2"
   },
   "license": "MIT",
   "private": true,
